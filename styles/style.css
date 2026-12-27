@@ -150,3 +150,63 @@ a:hover {
     padding: 20px;
   }
 }
+
+/* 技能与工具表格 */
+
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 16px;
+  color: #334155;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 表头样式 */
+
+.skills-table th {
+  background-color: #1e3a5f;
+  color: white;
+  padding: 15px;
+  text-align: left;
+}
+
+/* 单元格样式 */
+
+.skills-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* 偶数行背景 */
+
+.skills-table tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+/* 鼠标悬停效果 */
+
+.skills-table tbody tr:hover {
+  background-color: #dbeafe;
+  transition: background-color 0.3s;
+}
+
+/* 窄屏显示 */
+
+@media (max-width: 768px) {
+  .skills-table {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+
+  .skills-table th,
+  .skills-table td {
+    padding: 8px;
+  }
+
+  .right {
+    width: 100%;
+  }
+}
