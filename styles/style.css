@@ -210,3 +210,136 @@ a:hover {
     width: 100%;
   }
 }
+
+/* ==========================
+   科研工具板块
+   ========================== */
+
+.research-tools {
+  margin: 35px 0;
+}
+
+.tool-card {
+  background-color: #f8fafc;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(30, 58, 95, 0.06);
+  transition: box-shadow 0.3s;
+}
+
+.tool-card:hover {
+  box-shadow: 0 8px 24px rgba(30, 58, 95, 0.12);
+}
+
+.tool-card h3 {
+  color: #1e3a5f;
+  font-size: 22px;
+  margin-top: 0;
+}
+
+.tool-card p {
+  color: #475569;
+  line-height: 1.8;
+}
+
+.tool-card ul {
+  padding-left: 22px;
+  line-height: 2;
+  color: #334155;
+}
+
+/* 功能按钮 */
+
+.tool-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.tool-buttons .tool-button {
+  display: inline-block;
+  padding: 12px 22px;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.tool-buttons .tool-button:hover {
+  background-color: #1d4ed8;
+}
+
+.tool-buttons .github-button {
+  background-color: #1e293b;
+}
+
+.tool-buttons .github-button:hover {
+  background-color: #334155;
+}
+
+/* 数据使用提示 */
+
+.tool-card .tool-notice {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* 在线工具折叠区域 */
+
+.tool-preview {
+  margin-top: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background-color: white;
+  overflow: hidden;
+}
+
+.tool-preview summary {
+  padding: 16px;
+  background-color: #eaf2ff;
+  color: #1e3a5f;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.tool-preview summary:hover {
+  background-color: #dbeafe;
+}
+
+.tool-preview iframe {
+  display: block;
+  width: 100%;
+  height: 800px;
+  border: none;
+}
+
+/* 手机端适配 */
+
+@media (max-width: 768px) {
+
+  .tool-card {
+    padding: 14px;
+  }
+
+  .tool-card h3 {
+    font-size: 19px;
+  }
+
+  .tool-buttons {
+    flex-direction: column;
+  }
+
+  .tool-buttons .tool-button {
+    text-align: center;
+  }
+
+  .tool-preview iframe {
+    height: 650px;
+  }
+
+}
